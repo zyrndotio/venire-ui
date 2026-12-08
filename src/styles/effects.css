@@ -1,0 +1,57 @@
+[data-retro-theme='80s'] .venire-crt::before {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, transparent 0 2px, #9dff9a0c 3px, transparent 4px);
+  content: '';
+}
+
+[data-retro-theme='80s'] .venire-crt::after {
+  position: fixed;
+  z-index: 21;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 60%, #0008);
+  content: '';
+  animation: venire-flicker 0.18s infinite alternate;
+}
+
+[data-retro-theme='90s'] .venire-raised {
+  border-top: 2px solid var(--venire-highlight);
+  border-left: 2px solid var(--venire-highlight);
+  border-right: 2px solid var(--venire-dark);
+  border-bottom: 2px solid var(--venire-dark);
+  box-shadow: 2px 2px 0 var(--venire-shadow);
+}
+
+[data-retro-theme='90s'] .venire-sunken {
+  border-top: 2px solid var(--venire-shadow);
+  border-left: 2px solid var(--venire-shadow);
+  border-right: 2px solid var(--venire-highlight);
+  border-bottom: 2px solid var(--venire-highlight);
+}
+
+[data-retro-theme='web1'] .venire-divider {
+  height: 8px;
+  border: 0;
+  border-top: 3px ridge var(--venire-accent-2);
+  border-bottom: 2px groove var(--venire-accent);
+}
+
+[data-retro-theme='web1'] .venire-blink { animation: venire-blink 1s steps(2, start) infinite; }
+[data-retro-theme='web2'] .venire-gloss::after {
+  position: absolute;
+  inset: 1px 1px 52% 1px;
+  border-radius: inherit;
+  background: linear-gradient(#fff9, transparent);
+  content: '';
+  pointer-events: none;
+}
+
+@keyframes venire-flicker { from { opacity: 0.96; } to { opacity: 1; } }
+@keyframes venire-blink { 50% { visibility: hidden; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

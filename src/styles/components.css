@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+body { background: var(--venire-bg); color: var(--venire-text); font-family: var(--venire-font); }
+button, input { font: inherit; }
+button { cursor: pointer; }
+.venire-playground { min-height: 100vh; padding: 24px; background: var(--venire-bg); color: var(--venire-text); transition: background 180ms ease, color 180ms ease; }
+.venire-page { width: min(1120px, 100%); margin: 0 auto; }
+.venire-header { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; margin-bottom: 18px; }
+.venire-title { margin: 0; font-size: clamp(26px, 5vw, 48px); letter-spacing: -0.05em; }
+.venire-subtitle { max-width: 650px; margin: 8px 0 0; opacity: .8; line-height: 1.5; }
+.venire-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 16px; }
+.venire-button { position: relative; min-height: 34px; padding: 7px 13px; border: 2px outset var(--venire-surface); background: var(--venire-surface); color: var(--venire-text); border-radius: var(--venire-radius); box-shadow: 2px 2px 0 var(--venire-shadow); text-shadow: none; }
+.venire-button:hover { filter: brightness(1.08); }
+.venire-button:active { border-style: inset; transform: translate(1px, 1px); box-shadow: none; }
+.venire-button--primary { background: var(--venire-accent); color: var(--venire-highlight); }
+.venire-button--danger { background: #9c1c1c; color: #fff; }
+[data-retro-theme='80s'] .venire-button { border: 1px solid var(--venire-accent); background: var(--venire-surface); box-shadow: 0 0 9px #9dff9a44; color: var(--venire-text); }
+[data-retro-theme='web1'] .venire-button { border: 3px ridge var(--venire-accent); border-radius: 4px; background: linear-gradient(var(--venire-accent-2), var(--venire-accent)); color: #000; font-weight: 700; }
+[data-retro-theme='web2'] .venire-button { border: 1px solid #fff9; border-radius: 999px; background: linear-gradient(#fff, var(--venire-accent-2) 45%, var(--venire-accent)); color: #062957; box-shadow: 0 2px 6px var(--venire-shadow); }
+.venire-window { position: relative; min-height: 120px; overflow: hidden; border-radius: var(--venire-radius); background: var(--venire-surface); color: var(--venire-text); transition: box-shadow 180ms ease; }
+.venire-window__titlebar { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; padding: 4px 6px; background: var(--venire-accent); color: var(--venire-highlight); cursor: grab; user-select: none; }
+.venire-window__titlebar:active { cursor: grabbing; }
+.venire-window__title { overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.venire-window__controls { display: flex; gap: 3px; }
+.venire-window__control { width: 22px; height: 20px; padding: 0; border: 1px outset var(--venire-surface); background: var(--venire-surface); color: var(--venire-text); line-height: 16px; }
+.venire-window__body { padding: 16px; }
+[data-retro-theme='80s'] .venire-window { border: 1px solid var(--venire-accent); box-shadow: 0 0 18px #9dff9a33; }
+[data-retro-theme='90s'] .venire-window { border-top: 2px solid #fff; border-left: 2px solid #fff; border-right: 2px solid #000; border-bottom: 2px solid #000; box-shadow: 3px 3px 0 #404040; }
+[data-retro-theme='web1'] .venire-window { border: 4px ridge var(--venire-accent-2); box-shadow: 5px 5px 0 #0008; }
+[data-retro-theme='web2'] .venire-window { border: 1px solid #fff; box-shadow: 0 8px 22px var(--venire-shadow); }
+.venire-input { display: grid; gap: 5px; color: inherit; }
+.venire-input__label { font-size: 12px; font-weight: 700; }
+.venire-input input { min-height: 34px; padding: 6px 8px; border: 2px inset var(--venire-surface); border-radius: var(--venire-radius); background: var(--venire-highlight); color: #000; }
+[data-retro-theme='80s'] .venire-input input { border: 1px solid var(--venire-accent); background: #000; color: var(--venire-text); }
+[data-retro-theme='web1'] .venire-input input { border: 3px groove var(--venire-accent); background: #fff; }
+[data-retro-theme='web2'] .venire-input input { border: 1px solid #78b8e4; border-radius: 7px; box-shadow: inset 0 1px 3px #24508055; }
+.venire-ticker { overflow: hidden; padding: 7px 0; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; white-space: nowrap; }
+.venire-ticker__track { display: inline-flex; min-width: max-content; animation: venire-ticker 18s linear infinite; }
+.venire-ticker__track span { padding-right: 4rem; }
+.venire-ticker:hover .venire-ticker__track { animation-play-state: paused; }
+.venire-ticker--slow .venire-ticker__track { animation-duration: 30s; }
+.venire-ticker--fast .venire-ticker__track { animation-duration: 10s; }
+.venire-badge { display: inline-flex; align-items: center; min-height: 22px; padding: 2px 7px; border: 1px solid currentColor; font-size: 11px; font-weight: 700; }
+.venire-badge--counter { background: #000; color: #ff3232; font-family: var(--venire-mono); letter-spacing: .08em; }
+.venire-badge--construction { color: #000; background: repeating-linear-gradient(135deg, #ffe900 0 10px, #161616 10px 20px); }
+.venire-badge--live { color: #fff; background: #d00000; }
+.venire-demo-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr); gap: 18px; align-items: start; }
+.venire-card { padding: 16px; border-radius: var(--venire-radius); background: var(--venire-surface-alt); }
+.venire-card h2 { margin-top: 0; }
+.venire-stack { display: grid; gap: 12px; }
+.venire-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.venire-caption { margin: 0; font-size: 12px; opacity: .78; line-height: 1.5; }
+.venire-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+@keyframes venire-ticker { to { transform: translateX(-50%); } }
+@media (max-width: 760px) { .venire-playground { padding: 14px; } .venire-header, .venire-demo-grid { grid-template-columns: 1fr; display: grid; } }

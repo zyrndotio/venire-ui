@@ -1,15 +1,15 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App'
+import { VenireProvider } from './components/retro/VenireProvider'
 import './index.css'
 
-const root = document.documentElement
-root.dataset.theme = 'dark'
-root.dataset.density = 'comfortable'
-root.dataset.motion = 'full'
+document.documentElement.dataset.retroTheme = '90s'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <VenireProvider defaultTheme="90s">
+      <App />
+    </VenireProvider>
   </StrictMode>,
 )

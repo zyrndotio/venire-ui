@@ -1,8 +1,8 @@
-# Kestrel UI — Implementation Plan
+# Venire UI — Implementation Plan
 
 ## Product scope
 
-Kestrel UI is a fast, dark-first, retro-futurist React + TypeScript + Tailwind CSS v4 component kit and interactive showcase site for developer tooling and expressive interfaces. The first delivery is a static frontend with no server or database requirements.
+Venire UI is a fast, dark-first, retro-futurist React + TypeScript + Tailwind CSS v4 component kit and interactive showcase site for developer tooling and expressive interfaces. The first delivery is a static frontend with no server or database requirements.
 
 The implementation will use Vite, React 19, TypeScript in strict mode, Tailwind CSS v4 through `@tailwindcss/vite`, CSS custom properties for the complete theme system, `clsx`, `tailwind-merge`, `class-variance-authority`, `lucide-react`, and oxlint with React and JSX-a11y plugins. CSS transitions and keyframes are preferred over JavaScript animation libraries.
 
@@ -49,18 +49,18 @@ Use Inter as the primary UI sans with a robust local fallback stack; use JetBrai
 
 ### Brand essence and voice
 
-Kestrel UI is a tactile instrument kit for developers who want expressive interfaces without runtime bloat. Personality: precise, tactile, alert.
+Venire UI is a tactile instrument kit for developers who want expressive interfaces without runtime bloat. Personality: precise, tactile, alert.
 
 Headlines and microcopy should be short, technical, and confident. Example lines: “Ship the signal, not the noise.” and “Every state gets a receipt.”
 
 ### Wordmark and signature color
 
-The wordmark is a compact `KESTREL / UI` lockup with a small signal mark that evokes a calibration notch, rendered as a CSS/SVG mark rather than plain body text. Cyan `#06b6d4` is the ownable Kestrel signal color and is reserved for active focus, live stream, and calibration accents.
+The wordmark is a compact `VENIRE / UI` lockup with a small signal mark that evokes a calibration notch, rendered as a CSS/SVG mark rather than plain body text. Cyan `#06b6d4` is the ownable Venire signal color and is reserved for active focus, live stream, and calibration accents.
 
 ## Architecture and project structure
 
 ```text
-kestrelui/
+venireui/
 ├── public/
 │   └── manus-routes.json
 ├── src/
@@ -114,4 +114,4 @@ The showcase itself uses SplitPane and ThemeWorkbench, includes navigation for a
 3. Implement tokens and primitives first, then the six components, then the documentation showcase.
 4. Enable host TypeScript diagnostics before the first application-code batch and resolve actionable diagnostics after each major batch.
 5. Verify `bun run build` and `bun run lint` with zero errors, plus HTTP checks for the preview and `/manus-routes.json`.
-6. Create the requested public GitHub repository `kestrel-ui`, add the requested description/topics, push `main`, and save the delivered project as the managed checkpoint.
+6. Create the requested public GitHub repository `venire-ui`, add the requested description/topics, push `main`, and save the delivered project as the managed checkpoint.

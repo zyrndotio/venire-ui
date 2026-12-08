@@ -1,8 +1,8 @@
-# Kestrel UI
+# Venire UI
 
 A sharp, tactile, dark-first React + TypeScript + Tailwind v4 component kit built for developer tooling and expressive interfaces.
 
-Kestrel UI treats interface state like an instrument reading: every action should leave a visible receipt. The system pairs dark obsidian and warm archival-paper surfaces with crisp structural borders, hard-offset tactile shadows, monospace telemetry, and restrained emerald, amber, crimson, and cyan signals. The implementation is CSS-first and keyboard-first so it stays responsive on low-power hardware and reliable under pressure.
+Venire UI treats interface state like an instrument reading: every action should leave a visible receipt. The system pairs dark obsidian and warm archival-paper surfaces with crisp structural borders, hard-offset tactile shadows, monospace telemetry, and restrained emerald, amber, crimson, and cyan signals. The implementation is CSS-first and keyboard-first so it stays responsive on low-power hardware and reliable under pressure.
 
 ## Quick start
 

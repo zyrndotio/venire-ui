@@ -51,18 +51,18 @@ input:focus-visible,
   color: var(--text-primary);
 }
 
-.kestrel-app {
+.venire-app {
   min-height: 100vh;
   background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
 }
 
-.kestrel-shell {
+.venire-shell {
   display: grid;
   grid-template-columns: 238px minmax(0, 1fr);
   min-height: 100vh;
 }
 
-.kestrel-rail {
+.venire-rail {
   position: sticky;
   top: 0;
   display: flex;
@@ -73,12 +73,12 @@ input:focus-visible,
   backdrop-filter: blur(16px);
 }
 
-.kestrel-main {
+.venire-main {
   min-width: 0;
   padding: var(--space-6) clamp(18px, 3vw, 48px) 64px;
 }
 
-.kestrel-brand {
+.venire-brand {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -86,7 +86,7 @@ input:focus-visible,
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.kestrel-mark {
+.venire-mark {
   position: relative;
   display: grid;
   width: 30px;
@@ -102,7 +102,7 @@ input:focus-visible,
   box-shadow: 2px 2px 0 color-mix(in srgb, var(--signal-info) 24%, transparent);
 }
 
-.kestrel-mark::after {
+.venire-mark::after {
   position: absolute;
   right: -5px;
   bottom: -5px;
@@ -113,7 +113,7 @@ input:focus-visible,
   content: '';
 }
 
-.kestrel-brand-name {
+.venire-brand-name {
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -123,7 +123,7 @@ input:focus-visible,
   letter-spacing: -0.03em;
 }
 
-.kestrel-brand-meta,
+.venire-brand-meta,
 .eyebrow,
 .micro-label,
 .code-label,
@@ -136,13 +136,13 @@ input:focus-visible,
   text-transform: uppercase;
 }
 
-.kestrel-brand-meta {
+.venire-brand-meta {
   color: var(--text-muted);
   font-size: 9px;
   font-weight: 600;
 }
 
-.kestrel-nav {
+.venire-nav {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -593,24 +593,24 @@ input:focus-visible,
 .loading-state svg { width: 18px; height: 18px; color: var(--signal-info); }
 .error-state { color: var(--signal-err); }
 .loading-state { color: var(--signal-warn); }
-.loading-state svg { animation: kestrel-spin 900ms linear infinite; color: var(--signal-warn); }
-@keyframes kestrel-spin { to { transform: rotate(360deg); } }
+.loading-state svg { animation: venire-spin 900ms linear infinite; color: var(--signal-warn); }
+@keyframes venire-spin { to { transform: rotate(360deg); } }
 
 @media (max-width: 960px) {
-  .kestrel-shell { grid-template-columns: 190px minmax(0, 1fr); }
+  .venire-shell { grid-template-columns: 190px minmax(0, 1fr); }
   .hero-block { grid-template-columns: 1fr; }
   .hero-stats { max-width: 300px; }
 }
 
 @media (max-width: 740px) {
-  .kestrel-shell { display: block; }
-  .kestrel-rail { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border-subtle); }
-  .kestrel-brand { padding: 15px 18px; }
-  .kestrel-nav { display: flex; flex-direction: row; padding: 10px 12px; overflow-x: auto; }
+  .venire-shell { display: block; }
+  .venire-rail { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border-subtle); }
+  .venire-brand { padding: 15px 18px; }
+  .venire-nav { display: flex; flex-direction: row; padding: 10px 12px; overflow-x: auto; }
   .nav-section-label { display: none; }
   .nav-item { min-width: 150px; }
   .rail-footer { display: none; }
-  .kestrel-main { padding: 18px 14px 42px; }
+  .venire-main { padding: 18px 14px 42px; }
   .topbar { margin-bottom: 30px; }
   .topbar-meta { max-width: 56%; line-height: 1.5; }
   .split-pane { display: block; min-height: 0; }

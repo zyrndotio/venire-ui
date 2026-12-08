@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-  <title id="title">Kestrel UI mark</title>
+  <title id="title">Venire UI mark</title>
   <desc id="desc">A cyan calibration mark on an obsidian square.</desc>
   <rect width="128" height="128" rx="18" fill="#09090b"/>
   <path d="M30 30h68v68H30z" fill="none" stroke="#06b6d4" stroke-width="4"/>

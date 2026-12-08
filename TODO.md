@@ -1,8 +1,8 @@
-# Kestrel UI — Delivery Outcomes
+# Venire UI — Delivery Outcomes
 
 ## Foundation and repository
 
-- [ ] Create a new public GitHub repository named `kestrel-ui` with description `A sharp, tactile, dark-first React + TypeScript + Tailwind v4 component kit built for developer tooling and expressive interfaces.` and topics `react`, `typescript`, `tailwindcss`, `ui-components`, `design-system`, `component-library`, and `vite`.
+- [ ] Create a new public GitHub repository named `venire-ui` with description `A sharp, tactile, dark-first React + TypeScript + Tailwind v4 component kit built for developer tooling and expressive interfaces.` and topics `react`, `typescript`, `tailwindcss`, `ui-components`, `design-system`, `component-library`, and `vite`.
 - [ ] Include a clean README explaining the design philosophy, Bun quick start, and component overview.
 - [ ] Use Vite + React 19 + TypeScript in strict mode.
 - [ ] Use Tailwind CSS v4 through `@tailwindcss/vite`, CSS custom properties in `src/styles/tokens.css`, `clsx`, `tailwind-merge`, `class-variance-authority`, and `lucide-react`.
@@ -32,7 +32,7 @@
 
 ## Showcase and validation
 
-- [ ] Build the showcase documentation app using Kestrel UI's own SplitPane and ThemeWorkbench components.
+- [ ] Build the showcase documentation app using Venire UI's own SplitPane and ThemeWorkbench components.
 - [ ] Include sidebar navigation for all six components.
 - [ ] Include an interactive live preview stage for each component.
 - [ ] Include prop/state toggles for loading, error, and empty edge cases.
